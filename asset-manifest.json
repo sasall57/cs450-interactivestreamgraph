@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cs450-interactivestreamgraph/static/css/main.0fe98b54.css",
+    "main.js": "/cs450-interactivestreamgraph/static/js/main.219223f3.js",
+    "index.html": "/cs450-interactivestreamgraph/index.html",
+    "main.0fe98b54.css.map": "/cs450-interactivestreamgraph/static/css/main.0fe98b54.css.map",
+    "main.219223f3.js.map": "/cs450-interactivestreamgraph/static/js/main.219223f3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0fe98b54.css",
+    "static/js/main.219223f3.js"
+  ]
+}
